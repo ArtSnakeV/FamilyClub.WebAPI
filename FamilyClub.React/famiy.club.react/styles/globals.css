@@ -637,3 +637,108 @@ body {
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
   background-color: color-mix(in srgb, var(--foreground-primary) 35%, transparent);
 }
+
+[data-theme="ink-night"] .payment-delivery-sheet {
+  background-image: none !important;
+  position: relative;
+}
+
+[data-theme="ink-night"] .payment-delivery-sheet::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: url("/images/Layout/Footer/long_background.png") center / 100% 100% no-repeat;
+  filter: invert(1) hue-rotate(180deg) brightness(0.55) contrast(0.9) saturate(0.5);
+  pointer-events: none;
+}
+
+[data-theme="ink-night"] .payment-delivery-sheet > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Product return — Ink Night sheet under text */
+[data-theme="ink-night"] .product-return-sheet {
+  background-image: none !important;
+  position: relative;
+}
+
+[data-theme="ink-night"] .product-return-sheet::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  background: url("/images/Layout/Footer/long_background1.png") center / 100% 100% no-repeat;
+  filter: invert(1) hue-rotate(180deg) brightness(0.55) contrast(0.9) saturate(0.5);
+  pointer-events: none;
+}
+
+[data-theme="ink-night"] .product-return-sheet > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Terms of use — Ink Night sheet under text */
+[data-theme="ink-night"] .terms-of-use-sheet {
+  background-image: none !important;
+  position: relative;
+}
+
+[data-theme="ink-night"] .terms-of-use-sheet::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: url("/images/Layout/Footer/long_background.png") center / 100% 100% no-repeat;
+  filter: invert(1) hue-rotate(180deg) brightness(0.55) contrast(0.9) saturate(0.5);
+  pointer-events: none;
+}
+
+[data-theme="ink-night"] .terms-of-use-sheet > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Personal data protection — Ink Night sheet under text */
+[data-theme="ink-night"] .personal-data-sheet {
+  background-image: none !important;
+  position: relative;
+}
+
+[data-theme="ink-night"] .personal-data-sheet::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: url("/images/Layout/Footer/long_background1.png") center / 100% 100% no-repeat;
+  filter: invert(1) hue-rotate(180deg) brightness(0.55) contrast(0.9) saturate(0.5);
+  pointer-events: none;
+}
+
+[data-theme="ink-night"] .personal-data-sheet > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Product publication policy — Ink Night sheet under text */
+[data-theme="ink-night"] .product-publication-sheet {
+  background-image: none !important;
+  position: relative;
+}
+
+[data-theme="ink-night"] .product-publication-sheet::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: url("/images/Layout/Footer/long_background1.png") center / 100% 100% no-repeat;
+  filter: invert(1) hue-rotate(180deg) brightness(0.55) contrast(0.9) saturate(0.5);
+  pointer-events: none;
+}
+
+[data-theme="ink-night"] .product-publication-sheet > * {
+  position: relative;
+  z-index: 1;
+}
