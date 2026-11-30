@@ -62,7 +62,7 @@ export default function PaymentDelivery() {
   const content = getPaymentDeliveryContent(locale);
 
   return (
-    <section className="relative w-full min-h-screen pt-0 pb-10 md:pb-16 px-2 sm:px-4">
+    <section className="relative w-full min-h-screen pt-0 pb-32 md:pb-40 px-2 sm:px-4 -mb-16 md:-mb-24">
       {/* Blurred interior background */}
       <div
         className="absolute inset-0 -z-10 bg-cover bg-center"
@@ -79,7 +79,7 @@ export default function PaymentDelivery() {
       <div className="relative mx-auto w-full max-w-[900px]">
         {/* Torn paper sheet from long_background.png */}
         <article
-          className="relative text-[var(--foreground-primary)] px-8 sm:px-12 md:px-16 lg:px-20 pt-10 md:pt-12 pb-12 md:pb-16"
+          className="payment-delivery-sheet relative text-[var(--foreground-primary)] px-8 sm:px-12 md:px-16 lg:px-20 pt-10 md:pt-12 pb-12 md:pb-16"
           style={{
             backgroundImage:
               "url('/images/Layout/Footer/long_background.png')",
